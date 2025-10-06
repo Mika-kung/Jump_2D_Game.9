@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กระต่ายน้อยกระโดดหนีแครอท</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen">
+            <h1>กระต่ายน้อยหนีแครอท</h1>
+            <p>มาช่วยกระต่ายน้อยกระโดดหนีแครอทกันเถอะ!</p>
+            <button id="start-button">เริ่มเล่น</button>
+            <button id="instructions-button">วิธีการเล่น</button>
+        </div>
+
+        <div id="instructions-screen" class="hidden">
+            <h1>วิธีการเล่น</h1>
+            <p>1. กดปุ่ม **SPACEBAR** เพื่อให้กระต่ายกระโดด</p>
+            <p>2. กระโดดหลบแครอทที่วิ่งเข้ามา</p>
+            <p>3. หากชนแครอท เกมจะจบลง!</p>
+            <button id="back-to-menu-button">กลับสู่เมนู</button>
+        </div>
+
+        <div id="player"></div>
+        <div id="obstacle"></div>
+        <div id="score">คะแนน: 0</div>
+
+        <div id="game-over-screen" class="hidden">
+            <h1>เกมโอเวอร์!</h1>
+            <p>คะแนนของคุณ: <span id="final-score">0</span></p>
+            <button id="restart-button">เล่นอีกครั้ง</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
